@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-crash-bug",
+  "version": "1.0.0",
+  "description": "WhatsApp Crash Bug Tool (Edu Only)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@whiskeysockets/baileys": "^6.6.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "author": "RYOO",
+  "license": "MIT"
+}
